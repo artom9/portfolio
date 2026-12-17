@@ -1,0 +1,16 @@
+:root {
+  --au-text: #21243d;
+  --au-accent: #ff6464;
+  --au-accent-dark: #e05656;
+  --au-blue: #edf7fa;
+  --au-link: #00a8cc;
+  --au-muted: #8695a4;
+  --au-badge: #142850;
+  --au-line: #e0e0e0;
+  --au-white: #ffffff;
+  --au-font: "Heebo", "Roboto", Arial, sans-serif;
+  --au-container: 904px;
+  --au-container-narrow: 681px;
+  --au-radius: 4px;
+  --au-radius-small: 2px;
+}
